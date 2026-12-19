@@ -18,6 +18,13 @@
 <p>
   <a href="https://huggingface.co/spaces/chengpingan/long-context-preference-optimization"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF%20Space-Interactive%20Demo-f59e0b" alt="HF Space"></a>
   <a href="https://huggingface.co/collections/rocketduan/longmab-po-68a7241776ad26006038efa3"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF%20Models-Checkpoints-blue" alt="HF Checkpoints"></a>
+  <a href="https://huggingface.co/datasets/chengpingan/long-context-dpo-bandit-sampling-results"><img src="https://img.shields.io/badge/HF%20Dataset-Results%20Tables-ff9d00?logo=huggingface&logoColor=white" alt="HF Result Dataset"></a>
+  <a href="https://doi.org/10.5281/zenodo.25411818"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25411818-1682d4?logo=zenodo&logoColor=white" alt="Zenodo DOI"></a>
+</p>
+<p>
+  <a href="https://modelscope.cn/datasets/pingan1112321/long-context-dpo-bandit-sampling-results"><img src="https://img.shields.io/badge/ModelScope-Results%20Mirror-624aff" alt="ModelScope Mirror"></a>
+  <a href="https://www.kaggle.com/datasets/burkina/longmab-po-long-context-dpo-results"><img src="https://img.shields.io/badge/Kaggle-Results%20Dataset-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle Dataset"></a>
+  <a href="https://www.kaggle.com/code/burkina/starter-longmab-po-ucb-bandit-analysis"><img src="https://img.shields.io/badge/Kaggle-Starter%20Notebook-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle Starter Notebook"></a>
   <a href="https://github.com/NEUIR/LongMab-PO/actions/workflows/ci.yml"><img src="https://github.com/NEUIR/LongMab-PO/actions/workflows/ci.yml/badge.svg" alt="Zero-GPU CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="License: MIT"></a>
 </p>
@@ -63,6 +70,7 @@ Pass `--sweep-alpha` to run the exploration-factor sensitivity sweep ($\alpha \i
   ```
 - **开箱即用模型权重**：已在 Hugging Face 发布合并后的完整权重 [`rocketduan/Llama-3.1-8B-Instruct-LongMab-PO`](https://huggingface.co/rocketduan/Llama-3.1-8B-Instruct-LongMab-PO) 和 [`rocketduan/Qwen-2.5-7B-Instruct-LongMab-PO`](https://huggingface.co/rocketduan/Qwen-2.5-7B-Instruct-LongMab-PO)，下载后可直接通过 `MODEL_PATH=... bash scripts/eval.sh` 评测。
 - **全流程 GPU 复现**：按顺序执行 `bash scripts/gen_probe.sh` → `bash scripts/rollout.sh` → `bash scripts/construct_po_data.sh` → `bash scripts/llama3_dpo.sh`（或 `qwen2_dpo.sh`）→ `llamafactory-cli export` 合并 LoRA → `bash scripts/eval.sh`（脚本均支持在仓库根目录直接运行及环境变量覆写）。
+- **直达入口**：[项目主页](https://passionate11.github.io/LongMab-PO-project-page/) · [交互式 HF Space](https://huggingface.co/spaces/chengpingan/long-context-preference-optimization) · [HF 结果数据集](https://huggingface.co/datasets/chengpingan/long-context-dpo-bandit-sampling-results) · [Zenodo 永久 DOI](https://doi.org/10.5281/zenodo.25411818) · [ModelScope 魔搭镜像](https://modelscope.cn/datasets/pingan1112321/long-context-dpo-bandit-sampling-results) · [Kaggle 数据集](https://www.kaggle.com/datasets/burkina/longmab-po-long-context-dpo-results) · [Kaggle 入门 Notebook](https://www.kaggle.com/code/burkina/starter-longmab-po-ucb-bandit-analysis)
 
 </details>
 
@@ -109,6 +117,20 @@ Evaluated across 5 long-context QA benchmarks (1,101 samples total: LongBench **
 
 - **Highlights**: **+7.72 SubEM / +6.40 F1** over Vanilla on Llama-3.1-8B-Instruct (**+6.16 / +4.28** over best baseline LongFaith-PO), and **+5.03 SubEM / +8.97 F1** over Vanilla on Qwen-2.5-7B-Instruct.
 - **Scaling & Extrapolation (Tables 9–11)**: Consistently generalizes to `Qwen2.5-14B-Instruct` (**42.15 / 45.84**, +6.27 F1 vs Vanilla), `Qwen3-8B` (**39.75 / 46.82**), and 16k→128k LV-Eval HotPotWikiQA-mixup (**29.58 / 26.28** vs Vanilla 22.71 / 22.03).
+
+---
+
+## Released Resources & Mirrors
+
+All verified ACL 2026 benchmark result tables (Tables 1–3, 5–11 CSVs + synthetic UCB bandit fixture, MIT licensed; no raw third-party benchmark data redistributed), interactive demos, and released checkpoints are available across multiple permanent mirrors:
+
+| Resource | Description | Link |
+| :--- | :--- | :--- |
+| **Hugging Face Result Dataset** | Verified ACL 2026 CSV result tables & synthetic bandit analysis fixture (`MIT`). | [🤗 long-context-dpo-bandit-sampling-results](https://huggingface.co/datasets/chengpingan/long-context-dpo-bandit-sampling-results) |
+| **Zenodo Permanent Archive** | Archival snapshot with citable persistent DOI (`10.5281/zenodo.25411818`). | [Zenodo DOI](https://doi.org/10.5281/zenodo.25411818) |
+| **ModelScope (魔搭) Mirror** | Public China mirror of the verified result tables & bandit fixture. | [ModelScope Dataset](https://modelscope.cn/datasets/pingan1112321/long-context-dpo-bandit-sampling-results) |
+| **Kaggle Dataset & Notebook** | Public Kaggle result dataset plus an executable UCB bandit analysis starter notebook. | [Kaggle Dataset](https://www.kaggle.com/datasets/burkina/longmab-po-long-context-dpo-results) · [Starter Notebook](https://www.kaggle.com/code/burkina/starter-longmab-po-ucb-bandit-analysis) |
+| **Interactive Demos & Models** | Live zero-GPU browser Space, Colab quickstart, project page, and merged DPO checkpoints. | [🤗 HF Space](https://huggingface.co/spaces/chengpingan/long-context-preference-optimization) · [🤗 HF Models](https://huggingface.co/collections/rocketduan/longmab-po-68a7241776ad26006038efa3) · [Project Page](https://passionate11.github.io/LongMab-PO-project-page/) |
 
 ---
 
