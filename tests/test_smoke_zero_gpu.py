@@ -6,6 +6,7 @@ import ast
 import importlib.util
 import json
 import math
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -437,9 +438,14 @@ def test_cli_demo_and_notebook_validity(tmp_path: Path) -> None:
     assert len(data["strategies"]) == 3
     assert len(data["alpha_sweep"]) == 5
 
-    # Installed console entrypoint longmab-demo
+    # Installed console entrypoint longmab-demo (works even when venv bin is not on PATH)
+    cli_cmd = (
+        shutil.which("longmab-demo", path=str(Path(sys.executable).parent))
+        or shutil.which("longmab-demo")
+        or "longmab-demo"
+    )
     proc2 = subprocess.run(
-        ["longmab-demo", "--mock", "--rounds", "10"],
+        [cli_cmd, "--mock", "--rounds", "10"],
         capture_output=True,
         text=True,
         check=True,
