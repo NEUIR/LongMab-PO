@@ -1,10 +1,16 @@
-Python==3.10.15
+# Requires Python >= 3.10 (originally tested on Python 3.10.15)
+# For CPU-only quickstart demo & unit tests, install the lightweight package instead:
+#   pip install -e .
+numpy>=1.24.0
+pyyaml>=6.0
+tqdm
 torch==2.4.0
 transformers==4.45.1
-tqdm
 trl==0.8.6
 vllm==0.6.2
 sentence-transformers==3.4.1
 accelerate==1.0.0
 deepspeed==0.16.5
 peft==0.12.0
+# Optional (for FlashAttention-2 acceleration with openbmb/MiniCPM-Embedding on CUDA GPUs):
+# flash-attn>=2.6.0

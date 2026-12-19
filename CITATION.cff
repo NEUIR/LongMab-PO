@@ -1,0 +1,118 @@
+cff-version: 1.2.0
+title: "Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization"
+message: "If you use LongMab-PO in your research, please cite our ACL 2026 paper."
+type: software
+license: MIT
+url: "https://passionate11.github.io/LongMab-PO-project-page/"
+repository-code: "https://github.com/NEUIR/LongMab-PO"
+abstract: >-
+  LongMab-PO formulates long-context chunk selection as a Multi-Armed Bandit (MAB)
+  problem with probe-similarity initialization and Upper Confidence Bound (UCB)
+  exploration to synthesize high-quality, diverse reasoning trajectories and
+  preference pairs for long-context LLM Direct Preference Optimization (DPO).
+keywords:
+  - long-context
+  - preference-optimization
+  - dpo
+  - multi-armed-bandit
+  - ucb
+  - llm
+  - acl-2026
+authors:
+  - family-names: Duan
+    given-names: Shaohua
+    affiliation: Northeastern University
+  - family-names: Huang
+    given-names: Pengcheng
+    affiliation: Northeastern University
+    orcid: "https://orcid.org/0009-0006-1236-5500"
+  - family-names: Li
+    given-names: Xinze
+    affiliation: Northeastern University
+  - family-names: Liu
+    given-names: Zhenghao
+    affiliation: Northeastern University
+  - family-names: Yi
+    given-names: Xiaoyuan
+    affiliation: Microsoft Research Asia
+  - family-names: Yan
+    given-names: Yukun
+    affiliation: Tsinghua University
+  - family-names: Wang
+    given-names: Shuo
+    affiliation: Tsinghua University
+  - family-names: Gu
+    given-names: Yu
+    affiliation: Northeastern University
+  - family-names: Yu
+    given-names: Ge
+    affiliation: Northeastern University
+  - family-names: Sun
+    given-names: Maosong
+    affiliation: Tsinghua University
+identifiers:
+  - type: doi
+    value: "10.18653/v1/2026.acl-long.161"
+    description: ACL 2026 Main Oral Proceedings DOI
+  - type: other
+    value: "arXiv:2508.13993"
+    description: arXiv preprint identifier
+preferred-citation:
+  type: conference-paper
+  title: "Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization"
+  authors:
+    - family-names: Duan
+      given-names: Shaohua
+      affiliation: Northeastern University
+    - family-names: Huang
+      given-names: Pengcheng
+      affiliation: Northeastern University
+      orcid: "https://orcid.org/0009-0006-1236-5500"
+    - family-names: Li
+      given-names: Xinze
+      affiliation: Northeastern University
+    - family-names: Liu
+      given-names: Zhenghao
+      affiliation: Northeastern University
+    - family-names: Yi
+      given-names: Xiaoyuan
+      affiliation: Microsoft Research Asia
+    - family-names: Yan
+      given-names: Yukun
+      affiliation: Tsinghua University
+    - family-names: Wang
+      given-names: Shuo
+      affiliation: Tsinghua University
+    - family-names: Gu
+      given-names: Yu
+      affiliation: Northeastern University
+    - family-names: Yu
+      given-names: Ge
+      affiliation: Northeastern University
+    - family-names: Sun
+      given-names: Maosong
+      affiliation: Tsinghua University
+  editors:
+    - family-names: Liakata
+      given-names: Maria
+    - family-names: Moreira
+      given-names: Viviane P.
+    - family-names: Zhang
+      given-names: Jiajun
+    - family-names: Jurgens
+      given-names: David
+  collection-title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  conference:
+    name: "The 64th Annual Meeting of the Association for Computational Linguistics (ACL 2026)"
+    city: San Diego
+    region: California
+    country: US
+  publisher:
+    name: Association for Computational Linguistics
+  year: 2026
+  month: 7
+  start: 3559
+  end: 3575
+  isbn: "979-8-89176-390-6"
+  doi: "10.18653/v1/2026.acl-long.161"
+  url: "https://aclanthology.org/2026.acl-long.161/"

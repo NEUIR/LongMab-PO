@@ -13,6 +13,7 @@ pref_loss: sigmoid  # choices: [sigmoid (dpo), orpo, simpo]
 optim: adamw_torch
 
 ### dataset
+dataset_dir: ../data
 dataset: qwen_longmab_dpo_data
 template: qwen
 cutoff_len: 8500

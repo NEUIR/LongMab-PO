@@ -12,6 +12,7 @@ pref_ftx: 0.1
 optim: adamw_torch
 
 ### dataset
+dataset_dir: ../data
 dataset: llama3_longmab_dpo_data
 template: llama3
 cutoff_len: 8500
